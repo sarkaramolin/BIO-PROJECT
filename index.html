@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DNA Structure | Molecular Biology</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Syne (display) + Source Serif 4 (body) -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet" />
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== SCROLL PROGRESS BAR ===== -->
+  <div id="scroll-progress"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="dna-icon">🧬</span>
+        <span>DNA<em>Structure</em></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#what-is-dna">What is DNA</a></li>
+        <li><a href="#structure">Structure</a></li>
+        <li><a href="#components">Components</a></li>
+        <li><a href="#replication">Replication</a></li>
+        <li><a href="#fun-facts">Fun Facts</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+        <li><a href="#team">Team</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button id="darkModeToggle" title="Toggle dark/light mode">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" title="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero">
+    <canvas id="dnaCanvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge reveal">Molecular Biology</div>
+      <h1 class="hero-title reveal">Understanding the<br/><span class="gradient-text">Structure of DNA</span></h1>
+      <p class="hero-sub reveal">Explore the elegant double helix — the molecular blueprint of all living things. A comprehensive guide for college-level students.</p>
+      <div class="hero-cta reveal">
+        <a href="#what-is-dna" class="btn-primary">Begin Exploring</a>
+        <a href="#quiz" class="btn-ghost">Take the Quiz</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== WHAT IS DNA ===== -->
+  <section id="what-is-dna" class="section">
+    <div class="container">
+      <div class="section-label reveal">Chapter 01</div>
+      <h2 class="section-title reveal">What is DNA?</h2>
+      <div class="two-col">
+        <div class="col-text reveal">
+          <p class="lead">Deoxyribonucleic acid (DNA) is the hereditary material in all known living organisms and most viruses. It carries the genetic instructions used in the growth, development, functioning, and reproduction of all known living organisms.</p>
+          <p>DNA is a long molecule that contains our unique genetic code. Think of it as a set of instructions, or a blueprint, for building every protein in our bodies. In humans, DNA is found in every cell and is tightly coiled around proteins called histones to form structures known as chromosomes.</p>
+
+          <h3>Importance in Genetics</h3>
+          <p>DNA determines the traits inherited from parents, drives the development of an organism, regulates how genes are expressed, and carries mutations that drive evolution. Understanding DNA is fundamental to medicine, forensics, agriculture, and our comprehension of life itself.</p>
+
+          <h3>Historical Discovery</h3>
+          <div class="history-card reveal">
+            <div class="history-year">1953</div>
+            <div class="history-info">
+              <strong>Watson &amp; Crick</strong>
+              <p>James Watson and Francis Crick, using X-ray diffraction data from Rosalind Franklin and Maurice Wilkins, proposed the double helix model of DNA. Their landmark paper in <em>Nature</em> revolutionized biology and earned Watson, Crick, and Wilkins the 1962 Nobel Prize in Physiology or Medicine.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-visual reveal">
+          <div class="molecule-diagram">
+            <canvas id="moleculeCanvas" width="340" height="420"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STRUCTURE OF DNA ===== -->
+  <section id="structure" class="section section-alt">
+    <div class="container">
+      <div class="section-label reveal">Chapter 02</div>
+      <h2 class="section-title reveal">Structure of DNA</h2>
+
+      <div class="structure-grid">
+
+        <div class="info-card reveal" data-info="helix">
+          <div class="card-icon">🔀</div>
+          <h3>The Double Helix</h3>
+          <p>DNA forms a right-handed double helix — two polynucleotide chains wound around a common axis. The sugar-phosphate backbones run antiparallel (one 5'→3', the other 3'→5') on the outside, while the nitrogenous bases face inward, stacked like steps of a twisted ladder.</p>
+          <button class="expand-btn">Read more <i class="fas fa-chevron-down"></i></button>
+          <div class="extra-content">
+            <p>The helical structure has a diameter of approximately 2 nm, with each complete turn (one "period") spanning about 3.4 nm and encompassing 10 base pairs. The major and minor grooves of the helix provide binding sites for regulatory proteins.</p>
+          </div>
+        </div>
+
+        <div class="info-card reveal" data-info="nucleotide">
+          <div class="card-icon">🔬</div>
+          <h3>Nucleotides</h3>
+          <p>Each nucleotide — the monomer of DNA — consists of three parts: a five-carbon deoxyribose sugar, a phosphate group attached to the 5' carbon, and a nitrogenous base attached to the 1' carbon of the sugar.</p>
+          <button class="expand-btn">Read more <i class="fas fa-chevron-down"></i></button>
+          <div class="extra-content">
+            <p>Nucleotides are linked by 3'–5' phosphodiester bonds, formed between the 3'-OH of one sugar and the 5'-phosphate of the next, creating the continuous sugar-phosphate backbone with directionality.</p>
+          </div>
+        </div>
+
+        <div class="info-card reveal" data-info="base-pairing">
+          <div class="card-icon">🧲</div>
+          <h3>Base Pairing Rules</h3>
+          <p>Complementary base pairing follows Chargaff's rules: Adenine (A) pairs with Thymine (T) via <strong>2 hydrogen bonds</strong>, and Guanine (G) pairs with Cytosine (C) via <strong>3 hydrogen bonds</strong>.</p>
+          <div class="base-pair-visual">
+            <span class="base adenine">A</span>
+            <span class="bond-dots">·· ··</span>
+            <span class="base thymine">T</span>
+          </div>
+          <div class="base-pair-visual">
+            <span class="base guanine">G</span>
+            <span class="bond-dots">··· ···</span>
+            <span class="base cytosine">C</span>
+          </div>
+          <button class="expand-btn">Read more <i class="fas fa-chevron-down"></i></button>
+          <div class="extra-content">
+            <p>This specific pairing means that if you know the sequence of one strand, you can always deduce the complementary strand. This complementarity is essential for DNA replication and transcription.</p>
+          </div>
+        </div>
+
+        <div class="info-card reveal" data-info="bonds">
+          <div class="card-icon">⚡</div>
+          <h3>Chemical Bonds</h3>
+          <p>DNA's stability relies on multiple bond types working together. Covalent phosphodiester bonds link nucleotides within each strand. Hydrogen bonds hold complementary base pairs. Van der Waals forces (base stacking) stabilize the helix interior.</p>
+          <button class="expand-btn">Read more <i class="fas fa-chevron-down"></i></button>
+          <div class="extra-content">
+            <p>Although individual hydrogen bonds are weak, their cumulative effect across millions of base pairs provides remarkable stability. Hydrophobic base stacking also contributes significantly to the overall thermodynamic stability of the double helix.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Interactive Base Pair Diagram -->
+      <div class="base-diagram-wrap reveal">
+        <h3 class="sub-title">Interactive Base Pairing Diagram</h3>
+        <div class="base-diagram">
+          <div class="strand strand-left">
+            <div class="nt-block nt-a" data-pair="T">A</div>
+            <div class="nt-block nt-t" data-pair="A">T</div>
+            <div class="nt-block nt-g" data-pair="C">G</div>
+            <div class="nt-block nt-c" data-pair="G">C</div>
+            <div class="nt-block nt-a" data-pair="T">A</div>
+            <div class="nt-block nt-g" data-pair="C">G</div>
+          </div>
+          <div class="strand-center">
+            <div class="bond-line" data-bonds="2">— — —</div>
+            <div class="bond-line" data-bonds="2">— — —</div>
+            <div class="bond-line" data-bonds="3">———</div>
+            <div class="bond-line" data-bonds="3">———</div>
+            <div class="bond-line" data-bonds="2">— — —</div>
+            <div class="bond-line" data-bonds="3">———</div>
+          </div>
+          <div class="strand strand-right">
+            <div class="nt-block nt-t" data-pair="A">T</div>
+            <div class="nt-block nt-a" data-pair="T">A</div>
+            <div class="nt-block nt-c" data-pair="G">C</div>
+            <div class="nt-block nt-g" data-pair="C">G</div>
+            <div class="nt-block nt-t" data-pair="A">T</div>
+            <div class="nt-block nt-c" data-pair="G">C</div>
+          </div>
+        </div>
+        <p class="diagram-note"><i class="fas fa-hand-pointer"></i> Hover over any base to highlight its pair</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DNA COMPONENTS ===== -->
+  <section id="components" class="section">
+    <div class="container">
+      <div class="section-label reveal">Chapter 03</div>
+      <h2 class="section-title reveal">DNA Components</h2>
+
+      <div class="components-tabs reveal">
+        <div class="tab-buttons">
+          <button class="tab-btn active" data-tab="sugar">Deoxyribose Sugar</button>
+          <button class="tab-btn" data-tab="phosphate">Phosphate Group</button>
+          <button class="tab-btn" data-tab="purines">Purines</button>
+          <button class="tab-btn" data-tab="pyrimidines">Pyrimidines</button>
+        </div>
+
+        <div class="tab-content active" id="tab-sugar">
+          <div class="tab-inner">
+            <div class="tab-visual">
+              <div class="sugar-ring">
+                <div class="ring-label">C1'</div>
+                <div class="ring-label">C2'</div>
+                <div class="ring-label">C3'</div>
+                <div class="ring-label">C4'</div>
+                <div class="ring-label">O4'</div>
+                <div class="ring-label">C5'</div>
+              </div>
+            </div>
+            <div class="tab-text">
+              <h3>2'-Deoxyribose</h3>
+              <p>The sugar in DNA is 2'-deoxyribose, a five-carbon (pentose) sugar forming a furanose ring. It is distinguished from ribose (found in RNA) by the absence of a hydroxyl group (-OH) at the 2' position — replaced by a simple hydrogen (-H).</p>
+              <ul class="feature-list">
+                <li><i class="fas fa-circle-check"></i> 5-carbon pentose sugar</li>
+                <li><i class="fas fa-circle-check"></i> Furanose (5-membered ring) form</li>
+                <li><i class="fas fa-circle-check"></i> 2'-deoxy gives DNA greater chemical stability than RNA</li>
+                <li><i class="fas fa-circle-check"></i> C1' attaches to nitrogenous base; C5' to phosphate group</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-phosphate">
+          <div class="tab-inner">
+            <div class="tab-visual">
+              <div class="phosphate-diagram">
+                <div class="p-atom">P</div>
+                <div class="o-atoms">
+                  <span>O⁻</span><span>O⁻</span>
+                  <span>O–5'</span><span>O–3'</span>
+                </div>
+              </div>
+            </div>
+            <div class="tab-text">
+              <h3>Phosphate Group</h3>
+              <p>Each nucleotide contains a phosphate group (PO₄³⁻) linked to the 5' carbon of the deoxyribose sugar. Phosphate groups carry a negative charge at physiological pH, making DNA an acidic molecule (hence "acid" in the name).</p>
+              <ul class="feature-list">
+                <li><i class="fas fa-circle-check"></i> Negatively charged at physiological pH (~-2 per group)</li>
+                <li><i class="fas fa-circle-check"></i> Forms phosphodiester bonds linking successive nucleotides</li>
+                <li><i class="fas fa-circle-check"></i> Creates the outer "backbone" of the helix</li>
+                <li><i class="fas fa-circle-check"></i> Repelled by like charges — prevented by Mg²⁺ and histones</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-purines">
+          <div class="tab-inner">
+            <div class="tab-visual">
+              <div class="bases-visual">
+                <div class="base-card big adenine-card">
+                  <strong>A</strong>
+                  <span>Adenine</span>
+                  <small>pairs with T (2 H-bonds)</small>
+                </div>
+                <div class="base-card big guanine-card">
+                  <strong>G</strong>
+                  <span>Guanine</span>
+                  <small>pairs with C (3 H-bonds)</small>
+                </div>
+              </div>
+            </div>
+            <div class="tab-text">
+              <h3>Purines: Adenine &amp; Guanine</h3>
+              <p>Purines have a double-ring structure — a pyrimidine ring fused to an imidazole ring. They are the larger of the two classes of nitrogenous bases.</p>
+              <ul class="feature-list">
+                <li><i class="fas fa-circle-check"></i> <strong>Adenine (A)</strong>: 6-aminopurine; forms 2 H-bonds with Thymine</li>
+                <li><i class="fas fa-circle-check"></i> <strong>Guanine (G)</strong>: 2-amino-6-oxopurine; forms 3 H-bonds with Cytosine</li>
+                <li><i class="fas fa-circle-check"></i> Double-ring structure (9 atoms in ring system)</li>
+                <li><i class="fas fa-circle-check"></i> Always paired with a single-ring pyrimidine to maintain uniform helix width</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-pyrimidines">
+          <div class="tab-inner">
+            <div class="tab-visual">
+              <div class="bases-visual">
+                <div class="base-card big thymine-card">
+                  <strong>T</strong>
+                  <span>Thymine</span>
+                  <small>pairs with A (2 H-bonds)</small>
+                </div>
+                <div class="base-card big cytosine-card">
+                  <strong>C</strong>
+                  <span>Cytosine</span>
+                  <small>pairs with G (3 H-bonds)</small>
+                </div>
+              </div>
+            </div>
+            <div class="tab-text">
+              <h3>Pyrimidines: Thymine &amp; Cytosine</h3>
+              <p>Pyrimidines have a single six-membered ring. They are the smaller of the two classes of nitrogenous bases and always pair with purines in the double helix.</p>
+              <ul class="feature-list">
+                <li><i class="fas fa-circle-check"></i> <strong>Thymine (T)</strong>: 5-methyluracil; unique to DNA (replaced by Uracil in RNA)</li>
+                <li><i class="fas fa-circle-check"></i> <strong>Cytosine (C)</strong>: 2-oxo-4-aminopyrimidine; found in both DNA and RNA</li>
+                <li><i class="fas fa-circle-check"></i> Single-ring structure (6 atoms in ring)</li>
+                <li><i class="fas fa-circle-check"></i> The methyl group in Thymine aids in recognition and repair of deaminated cytosine</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DNA REPLICATION ===== -->
+  <section id="replication" class="section section-alt">
+    <div class="container">
+      <div class="section-label reveal">Chapter 04</div>
+      <h2 class="section-title reveal">DNA Replication</h2>
+      <p class="section-intro reveal">DNA replication is the biological process of producing two identical copies of DNA from one original molecule. It follows a semi-conservative model — each new double helix retains one parental strand.</p>
+
+      <div class="replication-steps">
+        <div class="rep-step reveal">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h3>Initiation</h3>
+            <p>Replication begins at specific sequences called <strong>origins of replication</strong>. Initiator proteins recognize and bind these sites. The enzyme <strong>Helicase</strong> unwinds and separates the two DNA strands, forming a replication fork. <strong>Topoisomerase</strong> relieves tension ahead of the fork.</p>
+          </div>
+        </div>
+        <div class="rep-step reveal">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h3>Primer Synthesis</h3>
+            <p><strong>Primase</strong> synthesizes short RNA primers (~10 nucleotides) complementary to the template strand. These primers provide the free 3'-OH end required by DNA Polymerase to begin synthesis. Without primers, DNA polymerase cannot initiate replication de novo.</p>
+          </div>
+        </div>
+        <div class="rep-step reveal">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h3>Elongation</h3>
+            <p><strong>DNA Polymerase III</strong> adds nucleotides in the 5'→3' direction using the template strand. The <strong>leading strand</strong> is synthesized continuously, while the <strong>lagging strand</strong> is synthesized discontinuously as Okazaki fragments (100–200 nt in eukaryotes).</p>
+          </div>
+        </div>
+        <div class="rep-step reveal">
+          <div class="step-num">04</div>
+          <div class="step-content">
+            <h3>Termination &amp; Proofreading</h3>
+            <p>RNA primers are removed by <strong>DNA Polymerase I</strong> and replaced with DNA. <strong>DNA Ligase</strong> seals the nicks between Okazaki fragments. The intrinsic 3'→5' exonuclease activity of DNA Polymerase provides proofreading, achieving an error rate of ~1 in 10⁹ base pairs.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="replication-visual reveal">
+        <canvas id="replicationCanvas" width="700" height="200"></canvas>
+        <p class="diagram-note">Animated: Semi-conservative replication fork</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FUN FACTS ===== -->
+  <section id="fun-facts" class="section">
+    <div class="container">
+      <div class="section-label reveal">Chapter 05</div>
+      <h2 class="section-title reveal">Fun Facts</h2>
+      <div class="facts-grid">
+
+        <div class="fact-card reveal">
+          <div class="fact-icon">🧬</div>
+          <div class="fact-number" data-target="6">0</div>
+          <div class="fact-unit">feet per cell</div>
+          <p>If the DNA from a single human cell were uncoiled and stretched end-to-end, it would extend roughly 6 feet (about 2 meters) — yet it's packed into a nucleus just 6 micrometers across.</p>
+        </div>
+
+        <div class="fact-card reveal">
+          <div class="fact-icon">🌍</div>
+          <div class="fact-number" data-target="37">0</div>
+          <div class="fact-unit">trillion cells</div>
+          <p>The human body contains approximately 37 trillion cells. If all your DNA were laid end to end it would stretch roughly 67 billion miles — enough to reach the Sun and back 360 times.</p>
+        </div>
+
+        <div class="fact-card reveal">
+          <div class="fact-icon">🤝</div>
+          <div class="fact-number-pct">99.9%</div>
+          <div class="fact-unit">genetically identical</div>
+          <p>Any two humans on Earth share about 99.9% of their DNA sequence. The 0.1% difference — about 3 million base pairs — accounts for all the variation in appearance, traits, and disease susceptibility.</p>
+        </div>
+
+        <div class="fact-card reveal">
+          <div class="fact-icon">🦧</div>
+          <div class="fact-number-pct">98.7%</div>
+          <div class="fact-unit">shared with chimpanzees</div>
+          <p>Humans and chimpanzees share approximately 98.7% of their DNA, confirming our close evolutionary relationship and common ancestry with other great apes.</p>
+        </div>
+
+        <div class="fact-card reveal">
+          <div class="fact-icon">🌱</div>
+          <div class="fact-number-pct">50%</div>
+          <div class="fact-unit">shared with bananas</div>
+          <p>Humans share about 50% of their DNA with bananas — a testament to the universal conservation of core cellular functions across all life forms on Earth.</p>
+        </div>
+
+        <div class="fact-card reveal">
+          <div class="fact-icon">⚡</div>
+          <div class="fact-number-pct">1 per 10⁹</div>
+          <div class="fact-unit">replication error rate</div>
+          <p>DNA replication is extraordinarily accurate — roughly 1 error per billion base pairs, thanks to proofreading enzymes and mismatch repair systems.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== QUIZ SECTION ===== -->
+  <section id="quiz" class="section section-alt">
+    <div class="container">
+      <div class="section-label reveal">Interactive</div>
+      <h2 class="section-title reveal">Test Your Knowledge</h2>
+      <p class="section-intro reveal">Challenge yourself with this short DNA quiz. Answer all questions and see your score at the end.</p>
+
+      <div class="quiz-container reveal" id="quizContainer">
+        <!-- Questions injected by JS -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== TEAM SECTION ===== -->
+  <section id="team" class="section">
+    <div class="container">
+      <div class="section-label reveal">Our Team</div>
+      <h2 class="section-title reveal">Meet the Researchers</h2>
+      <p class="section-intro reveal">This project was collaboratively developed by the following students as part of their molecular biology coursework.</p>
+
+      <div class="team-grid">
+        <div class="team-card reveal">
+          <div class="team-avatar">PG</div>
+          <h3>Pradeesh Govindarajan</h3>
+          <span class="reg-num">RA2511004010005</span>
+          <div class="team-role">Lead Researcher</div>
+        </div>
+        <div class="team-card reveal">
+          <div class="team-avatar">AF</div>
+          <h3>Anabia Faridi</h3>
+          <span class="reg-num">RA2511004010030</span>
+          <div class="team-role">Content Specialist</div>
+        </div>
+        <div class="team-card reveal">
+          <div class="team-avatar">AD</div>
+          <h3>Anushree Dutta</h3>
+          <span class="reg-num">RA2511004010034</span>
+          <div class="team-role">Visual Designer</div>
+        </div>
+        <div class="team-card reveal">
+          <div class="team-avatar">AS</div>
+          <h3>Amolin Sarkar</h3>
+          <span class="reg-num">RA2511004010041</span>
+          <div class="team-role">Data Analyst</div>
+        </div>
+        <div class="team-card reveal">
+          <div class="team-avatar">AT</div>
+          <h3>Atulya Singh</h3>
+          <span class="reg-num">RA2511004010042</span>
+          <div class="team-role">Web Developer</div>
+        </div>
+        <div class="team-card reveal">
+          <div class="team-avatar">SS</div>
+          <h3>Swaroop S</h3>
+          <span class="reg-num">RA2511004010045</span>
+          <div class="team-role">Illustrator</div>
+        </div>
+        <div class="team-card reveal">
+          <div class="team-avatar">AK</div>
+          <h3>Ayush Kumar</h3>
+          <span class="reg-num">RA2511004010063</span>
+          <div class="team-role">Research Editor</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">🧬 DNA<em>Structure</em></div>
+      <p class="footer-college">Department of Molecular Biology &amp; Genetics<br/>
+        <strong>SRM Institute of Science and Technology</strong>
+      </p>
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#what-is-dna">What is DNA</a>
+        <a href="#structure">Structure</a>
+        <a href="#components">Components</a>
+        <a href="#team">Team</a>
+      </div>
+      <p class="footer-copy">© <span id="yearSpan"></span> DNA Structure Project. All content for educational purposes.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
